@@ -1,0 +1,16 @@
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.csproj.GenerateResource.cache
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.GeneratedMSBuildEditorConfig.editorconfig
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.AssemblyInfoInputs.cache
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.AssemblyInfo.cs
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.csproj.CoreCompileInputs.cache
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.Form1.resources
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\bin\Debug\net10.0-windows\modul3_103082400049.exe
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\bin\Debug\net10.0-windows\modul3_103082400049.deps.json
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\bin\Debug\net10.0-windows\modul3_103082400049.runtimeconfig.json
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\bin\Debug\net10.0-windows\modul3_103082400049.dll
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\bin\Debug\net10.0-windows\modul3_103082400049.pdb
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.dll
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\refint\modul3_103082400049.dll
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.pdb
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\modul3_103082400049.genruntimeconfig.cache
+D:\NAUFAL\SEMESTER 4\KPL\modul3_103082400049\modul3_103082400049\obj\Debug\net10.0-windows\ref\modul3_103082400049.dll
